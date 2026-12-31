@@ -1,0 +1,1 @@
+export const LINKS = [["#/features", "Features", ""], ["#/shops", "Shop types", ""], ["#/hardware", "Hardware", ""], ["#/pricing", "Pricing", ""], ["#/help", "Help", ""], ["https://admin-dev.sharray.io/", "Client login", "m-only"]];

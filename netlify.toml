@@ -1,0 +1,25 @@
+﻿[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Netlify Dev wraps `npm run dev` (Vite on 5173 + Express API on 3001)
+[dev]
+  command = "npm run dev"
+  targetPort = 5173
+  port = 8888
+
+# SPA fallback
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
