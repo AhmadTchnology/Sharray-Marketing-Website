@@ -108,6 +108,9 @@ fieldset{border:0;padding:0;display:grid;gap:14px;min-width:0}legend{font-size:1
 @media(max-width:700px){.zz{grid-template-columns:1fr;gap:14px;margin-bottom:32px}.zz:nth-of-type(even) .art{order:0}#prog li span{display:none}}
 
 #f:has(.pf:not([hidden])){max-width:780px}
+
+/* Skip layout & paint work for offscreen sections on phones (video frames stay light). */
+@media(max-width:700px){main section:not(.hero):not(.shops-sec){content-visibility:auto;contain-intrinsic-size:auto 600px}}
 .bill{display:flex;justify-self:center;background:var(--line);border-radius:99px;padding:3px}form .bill label{display:block;position:relative}.bill input{position:absolute;opacity:0;width:100%;height:100%;cursor:pointer}.bill span{display:block;padding:7px 20px;border-radius:99px}.bill input:checked+span{background:var(--bg)}
 .pcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}form label.pc{position:relative;display:flex;flex-direction:column;gap:8px;border:1px solid var(--line);border-radius:18px;padding:24px 20px;cursor:pointer}.pc input{position:absolute;inset:0;opacity:0;cursor:pointer}.pc strong{font-size:1.25rem}.pc small{color:var(--mut);font-weight:400}.pc .y,.pc .yes,.pc:has(:checked) .no,.pf:has([value=Yearly]:checked) .m{display:none}.pf:has([value=Yearly]:checked) .y,.pc:has(:checked) .yes{display:inline}
 .pick{margin-top:10px;text-align:center;border:1px solid var(--line);border-radius:99px;padding:9px}.pc:has(:checked){border:2px solid var(--brand);padding:23px 19px;background:var(--brand-soft)}.pc:has(:checked) .pick{background:var(--btn);border-color:var(--btn);color:var(--on)}.bill label:has(:focus-visible),.pc:has(:focus-visible){outline:3px solid var(--blue);outline-offset:2px}

@@ -21,7 +21,7 @@ export function Home() {
 </p>
 </div>
 <div className={"media"}>
-<Video id="15914" tall="15914" hero />
+<Video id="15914" hero />
 </div>
 </section>
 <section className={"strip"} aria-label={"Shop types"}>
